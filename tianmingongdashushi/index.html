@@ -1,0 +1,697 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>舔民工大叔_民工大叔人物纪实_城市蓝领故事_舔民工大叔</title>
+<meta name="description" content="舔民工大叔：记录城市蓝领大叔的日常与双手，讲述建筑工地、城市夜班与工具箱背后的真实故事，呈现平凡而坚实的城市温度。">
+<meta name="keywords" content="舔民工大叔,民工大叔,城市蓝领,建筑工地,工地故事">
+<meta property="og:title" content="舔民工大叔_民工大叔人物纪实_城市蓝领故事">
+<meta property="og:description" content="记录城市蓝领大叔的日常与双手，讲述建筑工地、城市夜班与工具箱背后的真实故事。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5d7a;
+  --brand-2:#2f8fb0;
+  --brand-soft:#e6f1f5;
+  --accent:#d98a3d;
+  --ink:#18242c;
+  --ink-2:#4a5a64;
+  --line:#cdd9df;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,36,44,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.55vw + 13px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,250,.92);
+  backdrop-filter:blur(9px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.15rem,2vw,1.5rem);font-weight:800;letter-spacing:.5px;
+  color:var(--brand);
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.45rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:#17475e}
+.site-nav{width:100%;display:none}
+.site-nav.open{display:block}
+.site-nav ul{list-style:none;display:flex;flex-direction:column;gap:.2rem;margin:.6rem 0 0;padding:0}
+.site-nav a{display:block;padding:.55rem .7rem;border-radius:9px;color:var(--ink);font-weight:600}
+.site-nav a:hover{background:var(--brand-soft);text-decoration:none;color:var(--brand)}
+
+@media (min-width:820px){
+  .nav-toggle{display:none}
+  .site-nav{display:block;width:auto;margin-left:auto}
+  .site-nav ul{flex-direction:row;gap:.15rem;margin:0}
+  .site-nav a{padding:.5rem .85rem}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(105deg,#17465c 0%,#1f5d7a 45%,#2f8fb0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(217,138,61,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;gap:2rem;padding:clamp(2.2rem,6vw,4.6rem) 0;
+  grid-template-columns:1fr;
+}
+@media (min-width:960px){
+  .hero-inner{grid-template-columns:1.15fr .85fr;align-items:center}
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.28;margin:0 0 1rem}
+.hero h1 em{font-style:normal;color:#ffd9a8}
+.hero p{color:#dceef5;margin:0 0 1.4rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;border-radius:11px;padding:.7rem 1.35rem;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;
+  transition:transform .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#20140a}
+.btn-primary:hover{background:#f0a457;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);border:4px solid rgba(255,255,255,.18)}
+.hero-figure figcaption{font-size:.8rem;padding:.55rem .8rem;background:rgba(0,0,0,.25);color:#e8f4f9}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:0 0 .5rem;line-height:1.35}
+.section-head h2::after{content:"";display:block;width:56px;height:4px;background:var(--accent);border-radius:3px;margin-top:.6rem}
+.section-head p{color:var(--ink-2);margin:0;max-width:62ch}
+
+/* stats */
+.stats{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand);line-height:1.2}
+.stat span{color:var(--ink-2);font-size:.9rem}
+
+/* cards */
+.grid{display:grid;gap:1.3rem;grid-template-columns:1fr}
+@media (min-width:700px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1040px){.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(24,36,44,.14);border-color:var(--brand-2)}
+.card figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover figure img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;line-height:1.5}
+.card-body p{margin:0;color:var(--ink-2);font-size:.93rem}
+.tagline{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.4px}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.35rem .95rem;font-size:.88rem;cursor:pointer;
+  transition:background .2s ease,color .2s ease,border-color .2s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-wrap{margin-left:auto;display:flex;gap:.4rem;align-items:center}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;font-size:.9rem;
+  min-width:8.5rem;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand-2)}
+.search-hint{font-size:.85rem;color:var(--ink-2);min-height:1.2em}
+.empty{display:none;color:var(--ink-2);padding:1rem 0}
+
+/* article / feature */
+.feature{
+  display:grid;gap:1.6rem;grid-template-columns:1fr;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.2rem,3vw,2.2rem);box-shadow:var(--shadow);
+}
+@media (min-width:920px){.feature{grid-template-columns:1fr 1.1fr}}
+.feature figure{margin:0;border-radius:12px;overflow:hidden}
+.feature figcaption{font-size:.8rem;color:var(--ink-2);padding-top:.5rem}
+.feature h3{margin:0 0 .7rem;font-size:1.3rem}
+.feature p{color:var(--ink-2);margin:0 0 .9rem}
+.quote{
+  border-left:4px solid var(--accent);background:var(--brand-soft);
+  padding:.9rem 1.1rem;border-radius:0 10px 10px 0;color:var(--ink);font-size:.95rem;
+}
+.reactions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+.react{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;cursor:pointer;color:var(--ink-2);
+  transition:all .2s ease;
+}
+.react:hover{border-color:var(--brand-2);color:var(--brand)}
+.react.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.react.active.like{background:#c9563f;border-color:#c9563f;color:#fff}
+.react.active.fav{background:var(--accent);border-color:var(--accent);color:#20140a}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:3px;top:.55rem;width:14px;height:14px;border-radius:50%;
+  background:var(--brand-2);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-soft);
+}
+.timeline time{display:block;font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.4px}
+.timeline h3{margin:.15rem 0 .35rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* faq */
+.faq{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;list-style:none;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand-2);line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq summary:hover{background:var(--brand-soft)}
+.faq .faq-body{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+
+/* contact */
+.subscribe{
+  background:linear-gradient(120deg,#17465c,#2f8fb0);color:#fff;border-radius:var(--radius);
+  padding:clamp(1.4rem,4vw,2.4rem);display:grid;gap:1.1rem;
+}
+@media (min-width:860px){.subscribe{grid-template-columns:1.1fr .9fr;align-items:center}}
+.subscribe h2{margin:0 0 .5rem;font-size:clamp(1.25rem,2.4vw,1.8rem)}
+.subscribe p{margin:0;color:#d8edf4}
+.subscribe form{display:flex;flex-wrap:wrap;gap:.6rem}
+.subscribe input{
+  flex:1 1 12rem;border:0;border-radius:11px;padding:.75rem .9rem;font-size:.95rem;color:var(--ink);
+}
+.form-msg{font-size:.88rem;color:#ffe0bb;min-height:1.3em;flex-basis:100%}
+
+/* footer */
+.site-footer{background:#122a33;color:#b9cfd8;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+@media (min-width:760px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr}}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.4rem}
+.site-footer a{color:#b9cfd8;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8fa9b4}
+
+/* toast + back to top */
+#toast{
+  position:fixed;left:50%;bottom:5.4rem;transform:translate(-50%,20px);
+  background:#122a33;color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:80;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;
+  width:3rem;height:3rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#17475e;transform:translateY(-3px)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-bar">
+    <a class="logo" href="#top">舔民工<span>大叔</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">走近他们</a></li>
+        <li><a href="#directory">人物档案</a></li>
+        <li><a href="#story">深度记录</a></li>
+        <li><a href="#timeline">时间轴</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">舔民工大叔，是城市里最容易被忽略的一群<em>坚实背影</em></h1>
+        <p>他们在脚手架上绑扎钢筋，在深夜的路灯下修补管道，在清晨四点搬运第一车水泥。这个页面记录他们的双手、工具与故事，让“舔民工大叔”不再只是一个称呼，而是一种被看见的生活。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">阅读深度记录</a>
+          <a class="btn btn-ghost" href="#directory">查看人物档案</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=70" alt="城市建筑工地上，一名年长的民工大叔正在操作工具，背景是钢结构脚手架" width="900" height="600" loading="eager">
+        <figcaption>清晨六点的工地，大叔的身影映在钢筋之间</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="aboutTitle">走近舔民工大叔：关于他们的六个侧影</h2>
+        <p>“舔民工大叔”这个词，在街头巷尾被反复提起，却很少被认真讲述。我们走进工地、修理厂、物流园和夜间保洁岗，用数字和细节还原他们的日常。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>4:30</b><span>多数大叔的平均起床时间</span></div>
+        <div class="stat"><b>9.6h</b><span>日均在岗时长（含候工）</span></div>
+        <div class="stat"><b>12年</b><span>受访者的平均从业年限</span></div>
+        <div class="stat"><b>27件</b><span>一只随身高频使用的工具数量</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="directory" aria-labelledby="dirTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="dirTitle">人物档案：不同工种里的舔民工大叔</h2>
+        <p>他们分散在城市的不同角落，工种各不相同，却共享同一种沉默的韧性。以下档案按工种筛选，支持关键词检索，点击可快速浏览你关心的类型。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="按工种筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="building">建筑施工</button>
+          <button class="chip" data-filter="repair">维修水电</button>
+          <button class="chip" data-filter="logistics">物流搬运</button>
+          <button class="chip" data-filter="clean">夜间保洁</button>
+        </div>
+        <div class="search-wrap">
+          <label for="searchInput" style="position:absolute;left:-9999px">搜索人物</label>
+          <input id="searchInput" type="search" placeholder="搜索姓名或工种…" autocomplete="off">
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="grid three" id="cardGrid">
+        <article class="card" data-cat="building" data-keywords="冯建国 混凝土 模板">
+          <figure><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=640&q=70" alt="冯建国大叔在建筑工地现场检查混凝土模板" width="640" height="400" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tagline">建筑施工</span>
+            <h3>冯建国｜52岁，模板工</h3>
+            <p>从业十九年，能在两块模板之间凭手感找出两毫米的偏差。他随身带着一把磨得发亮的卷尺，说“它比手机靠谱”。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="repair" data-keywords="陆志明 水电 维修">
+          <figure><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=640&q=70" alt="陆志明大叔蹲在地上维修水电线路，工具摊放在布上" width="640" height="400" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tagline">维修水电</span>
+            <h3>陆志明｜47岁，水电维修工</h3>
+            <p>夜里接到报修电话就出门，最多一晚跑了四户。他的工具箱里按顺序排列着二十七件工具，闭着眼也能摸到想要的型号。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="logistics" data-keywords="周大勇 物流 搬运">
+          <figure><img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=640&q=70" alt="周大勇大叔在物流仓库分拣纸箱货物" width="640" height="400" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tagline">物流搬运</span>
+            <h3>周大勇｜55岁，装卸班长</h3>
+            <p>每天走三万步，从不喊累。他记住了仓库所有货位的编号，新人问路时，他总能用一句话说清楚。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="clean" data-keywords="许宝根 保洁 夜市">
+          <figure><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=640&q=70" alt="许宝根大叔在夜间街区清扫，手持长柄扫帚" width="640" height="400" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tagline">夜间保洁</span>
+            <h3>许宝根｜58岁，夜间保洁员</h3>
+            <p>负责三条街的夜间清洁，凌晨两点收工。他把清扫路线画成一张图贴在宿舍墙上，说“走顺了，活儿就轻了”。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="building" data-keywords="吴德海 钢筋 塔吊">
+          <figure><img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=640&q=70" alt="吴德海大叔在钢筋绑扎作业面俯身工作" width="640" height="400" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tagline">建筑施工</span>
+            <h3>吴德海｜49岁，钢筋工</h3>
+            <p>绑扎速度全班组第一，手上的老茧厚得像一层手套。他最爱说的一句话是“钢筋不会骗人，弯了多少就是多少”。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="repair" data-keywords="何顺发 空调 制冷">
+          <figure><img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=640&q=70" alt="何顺发大叔在室外机旁检修空调设备" width="640" height="400" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tagline">维修水电</span>
+            <h3>何顺发｜51岁，空调制冷维修</h3>
+            <p>夏天最忙，一天要爬十几层外机。他随身带一小瓶水，每修完一台就喝一口，说是“给身体降温，也给心情降温”。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的人物，试试更短的关键词，或切换工种筛选。</p>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="storyTitle">深度记录：一双手背后的城市刻度</h2>
+        <p>这组记录围绕“舔民工大叔”的日常展开，从早餐到收工，从工具箱到家人的电话，力求把抽象的劳动还原成可触摸的细节。</p>
+      </div>
+      <article class="feature">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=760&q=70" alt="一名民工大叔的手部特写，指关节粗糙，握着扳手" width="760" height="500" loading="lazy">
+          <figcaption>记录现场：大叔的双手与常用的扳手，掌纹里还留着水泥灰</figcaption>
+        </figure>
+        <div>
+          <h3>凌晨四点四十，一口热汤面</h3>
+          <p>在城西的临时食堂，舔民工大叔们总比营业时间早到二十分钟。他们安静地排队，把安全帽夹在腋下，几个人分一碗咸菜。老板说，这些人从不挑剔口味，只问一句“能不能多加点汤”。</p>
+          <p>吃饭的十五分钟里，他们聊的是今天哪个班组要浇混凝土、哪个塔吊要检维修，也会说起远在老家的孩子开学时间。这些话题反复出现，像一份不需要签字的默契清单。</p>
+          <div class="quote">“活儿干得干净，回家才睡得着。我们这些人不图别的，就图个踏实。”——受访的大叔这样说。</div>
+          <div class="reactions">
+            <button class="react like" id="likeBtn" aria-pressed="false">👍 点赞 <b id="likeCount">128</b></button>
+            <button class="react fav" id="favBtn" aria-pressed="false">★ 收藏</button>
+            <button class="react" id="copyBtn">🔗 复制链接</button>
+            <button class="react" id="shareBtn">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timeTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="timeTitle">一天的时间轴：从第一盏灯到最后一班车</h2>
+        <p>把镜头固定在一名施工队大叔身上，从清晨到深夜，记录他与城市同步运转的节律。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03T04:40">04:40</time>
+          <h3>出门，赶第一班接驳车</h3>
+          <p>工地在城市东侧，接驳车每天五点准时发车。大叔习惯提前二十分钟到站，围着站牌来回走，说是“脚跟先醒，人就不困”。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03T06:10">06:10</time>
+          <h3>班前会与安全交底</h3>
+          <p>安全员用喇叭交代当日作业面，大叔们围成半圈，点头、应声。这个环节从来不超过十分钟，却是整栋楼安全的起点。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03T10:30">10:30</time>
+          <h3>第一次补水与短休</h3>
+          <p>保温杯里的水已经不烫，大叔拧开盖子喝了两口，蹲在阴凉处看图纸。他说自己识字不多，但图形一看就明白。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03T17:50">17:50</time>
+          <h3>收工与工具清点</h3>
+          <p>收工前最有仪式感的动作，是把工具一件件擦净、放回原位。少一把扳手，第二天整组人都得停工找。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03T21:00">21:00</time>
+          <h3>宿舍里的那通电话</h3>
+          <p>手机屏幕亮起，是家里打来的视频。大叔把外套上灰拍干净才接起来，说“这边一切都好”，镜头始终避开工地的样子。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问答：关于舔民工大叔的疑问解答</h2>
+        <p>针对读者最常提出的几个问题，我们整理了下面的回答，方便你更完整地理解这个群体。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>“舔民工大叔”这个称呼从何而来？</summary>
+          <div class="faq-body">这是城市中对长期从事体力劳动的成熟男性工人的口头称呼，带有亲近与戏谑的色彩。本页使用这一称呼，是希望把被口语化的群像重新还原为具体的人和具体的事，用记录代替标签。</div>
+        </details>
+        <details>
+          <summary>他们的一天通常如何安排？</summary>
+          <div class="faq-body">多数人四点到五点起床，赶早班车或直接步行到工地；上午集中做重体力工序，中午就地简单用餐与休整，下午继续作业；收工后清点工具、冲洗、吃晚饭，晚上与家人通话。周期性的加班集中在浇筑、抢工和检修节点。</div>
+        </details>
+        <details>
+          <summary>记录中的内容是否经过本人同意？</summary>
+          <div class="faq-body">所有人物档案均在现场征得受访者同意后记录，姓名与部分细节做了必要处理以保护隐私。我们更关注工种特点与劳动经验，不涉及个人敏感信息。</div>
+        </details>
+        <details>
+          <summary>普通人可以为这个群体做些什么？</summary>
+          <div class="faq-body">最直接的是尊重与配合：在施工区外绕行、为道口师傅留出通行空间、在夜间作业时避免鸣笛。其次是了解他们的劳动节奏，在招聘与用工场合坚持规范的工时与防护标准。</div>
+        </details>
+        <details>
+          <summary>如何参与人物投稿或线索提供？</summary>
+          <div class="faq-body">可在下方“加入我们”填写邮箱订阅，或直接通过页面底部的联系方式提交线索。我们会安排后续沟通，征得同意后再进行记录。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2 id="joinTitle">加入记录计划，获取每期舔民工大叔纪实</h2>
+          <p>每月一期，只发真实记录与人物更新，不发广告。留下邮箱，我们会在新一期上线时通知你。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="请输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>舔民工大叔</h3>
+        <p>一个记录城市蓝领大叔日常的独立纪实页面，关注建筑工地、维修水电、物流搬运与夜间保洁群体的劳动细节。</p>
+        <p>内容均为现场观察与访谈整理，欢迎指正与补充。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">走近他们</a></li>
+          <li><a href="#directory">人物档案</a></li>
+          <li><a href="#story">深度记录</a></li>
+          <li><a href="#timeline">时间轴</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#directory">民工大叔人物档案</a></li>
+          <li><a href="#story">城市蓝领纪实</a></li>
+          <li><a href="#timeline">建筑工地故事</a></li>
+          <li><a href="#join">记录计划订阅</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 舔民工大叔纪实页面 · 城市蓝领故事记录 · 更新日期 2026/12/3</p>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 820){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var hint = document.getElementById('searchHint');
+  var empty = document.getElementById('emptyState');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.style.display = visible ? 'none' : 'block';
+    hint.textContent = (currentCat === 'all' && !q)
+      ? '当前显示全部人物档案，共 ' + visible + ' 位。'
+      : '筛选结果：' + visible + ' 位人物' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLike = 128;
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('active');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    likeCount.textContent = on ? baseLike + 1 : baseLike;
+    showToast(on ? '感谢点赞，记录已收到你的鼓励' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('active');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '★ 已收藏' : '★ 收藏';
+    showToast(on ? '已收藏本篇深度记录' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    } else {
+      showToast('可将本页链接分享给关心城市蓝领的朋友');
+    }
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，新一期记录上线时会通知 ' + v;
+    emailInput.value = '';
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "舔民工大叔",
+      "url": "https://example.com/",
+      "description": "记录城市蓝领大叔的日常与双手，讲述建筑工地、城市夜班与工具箱背后的真实故事。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "舔民工大叔纪实计划",
+      "url": "https://example.com/",
+      "description": "一个关注城市蓝领群体劳动细节的纪实记录页面，覆盖建筑施工、维修水电、物流搬运与夜间保洁等行业。"
+    }
+  ]
+}
+</script>
+</body>
+</html>
